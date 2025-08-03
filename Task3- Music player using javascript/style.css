@@ -1,0 +1,77 @@
+
+body {
+  background: linear-gradient(to right, #8360c3, #2ebf91);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.player {
+  background: #c5f6f4a2 , #cac1e3b3 ;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 320px;
+}
+
+.player h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.song-name {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.controls button {
+  background: #2ebf91;
+  border: none;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.3s;
+}
+
+.controls button:hover {
+  background: #229c75;
+}
+
+audio {
+  display: none;
+}
+
+.playlist {
+  margin-top: 25px;
+  text-align: left;
+  font-size: 14px;
+  color: #555;
+}
+
+.playlist li {
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.playlist li.active {
+  font-weight: bold;
+  color: #2ebf91;
+}
+
+.playlist li:hover {
+  text-decoration: underline;
+}
